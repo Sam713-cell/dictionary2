@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dictionary</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>
+        📖 Student Dictionary
+    </h1>
+
+    <p class="subtitle">
+        Learn English in an easy and fun way
+    </p>
+
+    <!-- Search Box -->
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="wordInput"
+            placeholder="Enter a word...">
+
+        <button id="micBtn" title="Speak Word">
+            <i class="fas fa-microphone"></i>
+        </button>
+
+        <button id="searchBtn">
+            Search
+        </button>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="top-buttons">
+
+        <button id="historyBtn">
+            📜 History
+        </button>
+
+        <button id="savedBtn">
+            ❤️ Saved Words
+        </button>
+
+        <button id="darkBtn">
+            🌙 Dark Mode
+        </button>
+
+    </div>
+
+    <!-- Loading -->
+
+    <div id="loading" class="loading hidden">
+
+        <div class="spinner"></div>
+
+        <p>Searching...</p>
+
+    </div>
+
+    <!-- Result -->
+
+    <div id="result" class="result hidden">
+
+        <div class="word-title">
+
+            <h2 id="wordName"></h2>
+
+            <button id="speakBtn">
+
+                <i class="fas fa-volume-up"></i>
+
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h3>📖 Simple Meaning</h3>
+
+            <p id="simpleMeaning"></p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>📚 Dictionary Meaning</h3>
+
+            <p id="dictionaryMeaning"></p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>🔄 Synonyms</h3>
+
+            <p id="synonyms"></p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>💬 Example</h3>
+
+            <p id="example"></p>
+
+        </div>
+
+        <button id="saveBtn" class="save-btn">
+
+            💾 Save Word
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
